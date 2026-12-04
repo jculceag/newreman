@@ -9,8 +9,10 @@ import {
   MAPS_URL,
   PHONE_DISPLAY,
   PHONE_TEL,
-  WHATSAPP_CONTACT_NAME,
   WHATSAPP_DISPLAY,
+  WHATSAPP_NELSON_DISPLAY,
+  WHATSAPP_NELSON_NAME,
+  WHATSAPP_NELSON_URL,
   WHATSAPP_URL,
 } from "@/lib/site";
 
@@ -22,7 +24,7 @@ export function Contact() {
           <SectionHeading
             eyebrow="Contato"
             title="Chama a gente"
-            description={`Fala com o ${WHATSAPP_CONTACT_NAME} no WhatsApp. Se preferir, liga, manda e-mail ou passa na Vila Romana.`}
+            description="Chama no WhatsApp. O Nelson também atende. Se preferir, liga, manda e-mail ou passa na Vila Romana."
           />
         </Reveal>
 
@@ -43,10 +45,23 @@ export function Contact() {
                     WhatsApp
                   </span>
                   <span className="mt-1 block text-lg font-semibold text-chalk">
-                    {WHATSAPP_CONTACT_NAME}
-                  </span>
-                  <span className="block text-sm text-muted">
                     {WHATSAPP_DISPLAY}
+                  </span>
+                </span>
+              </a>
+
+              <a
+                href={WHATSAPP_NELSON_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-4 rounded-md border border-hairline p-4 transition-colors hover:border-copper/40"
+              >
+                <span>
+                  <span className="block text-sm text-faint">
+                    WhatsApp · {WHATSAPP_NELSON_NAME}
+                  </span>
+                  <span className="mt-1 block text-base font-medium text-chalk">
+                    {WHATSAPP_NELSON_DISPLAY}
                   </span>
                 </span>
               </a>

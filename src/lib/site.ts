@@ -3,13 +3,19 @@
 export const SITE_NAME = "NEW REMAN";
 export const SITE_TAGLINE = "Recuperadora de Peças Elétricas Automotivas";
 
-export const WHATSAPP_E164 = "5511940363315";
-export const WHATSAPP_DISPLAY = "(11) 94036-3315";
-export const WHATSAPP_CONTACT_NAME = "Nelson Culceag";
+export const WHATSAPP_E164 = "5511910421992";
+export const WHATSAPP_DISPLAY = "(11) 91042-1992";
+export const WHATSAPP_TEL = "+5511910421992";
 export const WHATSAPP_PREFILL =
   "Olá, vim pelo site de vocês, gostaria de mais informações...";
 
 export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_E164}?text=${encodeURIComponent(WHATSAPP_PREFILL)}`;
+
+export const WHATSAPP_NELSON_E164 = "5511940363315";
+export const WHATSAPP_NELSON_TEL = "+5511940363315";
+export const WHATSAPP_NELSON_DISPLAY = "(11) 94036-3315";
+export const WHATSAPP_NELSON_NAME = "Nelson Culceag";
+export const WHATSAPP_NELSON_URL = `https://wa.me/${WHATSAPP_NELSON_E164}?text=${encodeURIComponent(WHATSAPP_PREFILL)}`;
 
 export const PHONE_DISPLAY = "(11) 3672-5333";
 export const PHONE_TEL = "+551136725333";
@@ -97,7 +103,7 @@ export const BENEFITS = [
   },
   {
     title: "Fala direto no WhatsApp",
-    body: "Chama o Nelson, manda foto da peça e já pede o orçamento. Sem enrolação.",
+    body: "Chama no WhatsApp, manda foto da peça e já pede o orçamento. Sem enrolação.",
   },
 ] as const;
 

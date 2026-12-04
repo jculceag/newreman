@@ -4,6 +4,10 @@ import {
   PHONE_TEL,
   SITE_NAME,
   SITE_TAGLINE,
+  WHATSAPP_DISPLAY,
+  WHATSAPP_NELSON_DISPLAY,
+  WHATSAPP_NELSON_NAME,
+  WHATSAPP_NELSON_URL,
   WHATSAPP_URL,
 } from "@/lib/site";
 
@@ -27,7 +31,15 @@ export function Footer() {
             rel="noopener noreferrer"
             className="hover:text-copper"
           >
-            WhatsApp orçamento
+            WhatsApp {WHATSAPP_DISPLAY}
+          </a>
+          <a
+            href={WHATSAPP_NELSON_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-copper"
+          >
+            {WHATSAPP_NELSON_NAME} {WHATSAPP_NELSON_DISPLAY}
           </a>
           <a href={`tel:${PHONE_TEL}`} className="hover:text-copper">
             {PHONE_DISPLAY}

@@ -6,6 +6,10 @@ import {
   EMAIL,
   PHONE_TEL,
   PRODUCTS,
+  WHATSAPP_NELSON_NAME,
+  WHATSAPP_NELSON_TEL,
+  WHATSAPP_NELSON_URL,
+  WHATSAPP_TEL,
   WHATSAPP_URL,
 } from "@/lib/site";
 import {
@@ -145,13 +149,23 @@ export default function RootLayout({
           opens: "08:00",
           closes: "18:00",
         },
-        contactPoint: {
-          "@type": "ContactPoint",
-          contactType: "sales",
-          telephone: PHONE_TEL,
-          availableLanguage: ["Portuguese"],
-          url: WHATSAPP_URL,
-        },
+        contactPoint: [
+          {
+            "@type": "ContactPoint",
+            contactType: "sales",
+            telephone: WHATSAPP_TEL,
+            availableLanguage: ["Portuguese"],
+            url: WHATSAPP_URL,
+          },
+          {
+            "@type": "ContactPoint",
+            contactType: "sales",
+            name: WHATSAPP_NELSON_NAME,
+            telephone: WHATSAPP_NELSON_TEL,
+            availableLanguage: ["Portuguese"],
+            url: WHATSAPP_NELSON_URL,
+          },
+        ],
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "Peças elétricas recuperadas",
