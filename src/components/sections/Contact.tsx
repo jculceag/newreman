@@ -11,7 +11,6 @@ import {
   PHONE_TEL,
   WHATSAPP_DISPLAY,
   WHATSAPP_NELSON_DISPLAY,
-  WHATSAPP_NELSON_NAME,
   WHATSAPP_NELSON_URL,
   WHATSAPP_URL,
 } from "@/lib/site";
@@ -24,7 +23,7 @@ export function Contact() {
           <SectionHeading
             eyebrow="Contato"
             title="Chama a gente"
-            description="Chama no WhatsApp. O Nelson também atende. Se preferir, liga, manda e-mail ou passa na Vila Romana."
+            description="Chama no WhatsApp. Se não atender, tem outro número. Se preferir, liga, manda e-mail ou passa na Vila Romana."
           />
         </Reveal>
 
@@ -58,7 +57,7 @@ export function Contact() {
               >
                 <span>
                   <span className="block text-sm text-faint">
-                    WhatsApp · {WHATSAPP_NELSON_NAME}
+                    Outro WhatsApp
                   </span>
                   <span className="mt-1 block text-base font-medium text-chalk">
                     {WHATSAPP_NELSON_DISPLAY}
